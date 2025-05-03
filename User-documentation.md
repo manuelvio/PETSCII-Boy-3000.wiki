@@ -1,3 +1,4 @@
+
 ## Floppy disk image contents
 
 ### BACKGROUND.SEQ
@@ -20,3 +21,5 @@ PETSCII-Boy has been successfully tested on VICE and Denise. No real hardware wa
 
 ## Main Menu
  
+![vice-screen-2025050316305225](https://github.com/user-attachments/assets/f6421ef5-eb63-4743-a640-19fa6ec4d2e5)
+
