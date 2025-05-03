@@ -21,7 +21,16 @@ PETSCII-Boy has been successfully tested on VICE and Denise. No real hardware wa
 
 ## Main Menu
  
-![vice-screen-2025050316305225](https://github.com/user-attachments/assets/f6421ef5-eb63-4743-a640-19fa6ec4d2e5)
+![Main Menu](https://github.com/user-attachments/assets/f6421ef5-eb63-4743-a640-19fa6ec4d2e5)
 
 Note that, initially, the neural network is untrained so, in order to correctly make it predict a digit you have to load the provided parameters or complete a training session from scratch.
 
+## Training process
+
+![Training](https://github.com/user-attachments/assets/83035d2d-c433-45d4-aa58-dbf49862100a)
+
+Training is performed by loading two times (epochs) an entire dataset (1593 digits). This allows the network to reach an accuracy of approximately 95%.
+
+Pressing a key during training prompts the user to interrupt the process, leaving the network parameters in a partially trained status.
+
+In order to preserve memory the dataset has been split into smaller batches of maximum 100 records. After a batch has been loaded from disk the network uses its data for the training process. Once completed this phase, batch data is being checked for accuracy computation.
