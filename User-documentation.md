@@ -27,6 +27,8 @@ Note that, initially, the neural network is untrained so, in order to correctly 
 
 ## Training process
 
+Training is started by pressing <kbd>F1</kbd>
+
 ![Training](https://github.com/user-attachments/assets/83035d2d-c433-45d4-aa58-dbf49862100a)
 
 Training is performed by loading two times (epochs) an entire dataset (1593 digits). This allows the network to reach an accuracy of approximately 95%.
@@ -34,3 +36,10 @@ Training is performed by loading two times (epochs) an entire dataset (1593 digi
 Pressing a key during training prompts the user to interrupt the process, leaving the network parameters in a partially trained status.
 
 In order to preserve memory the dataset has been split into smaller batches of maximum 100 records. After a batch has been loaded from disk the network uses its data for the training process. Once completed this phase, batch data is being checked for accuracy computation.
+
+## Saving data
+
+Current network parameters can be saved to disk, allowing a training session to be interrupted and resumed afterward.
+
+> [!WARNING]  
+> Any previous parameters state will be overwritten
