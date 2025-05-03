@@ -23,3 +23,5 @@ PETSCII-Boy has been successfully tested on VICE and Denise. No real hardware wa
  
 ![vice-screen-2025050316305225](https://github.com/user-attachments/assets/f6421ef5-eb63-4743-a640-19fa6ec4d2e5)
 
+Note that, initially, the neural network is untrained so, in order to correctly make it predict a digit you have to load the provided parameters or complete a training session from scratch.
+
