@@ -63,7 +63,7 @@ Pretty straightforward, <kbd>F4</kbd> clears the drawing area where a handwritte
 
 Inputs mode can be swapped from joystick to light pen (and back) by pressing <kbd>F1</kbd> and <kbd>F2</kbd>.
 
-Pressing <kbd>F5</kbd> exits drawing and starts prediction.
+Pressing <kbd>F5</kbd> exits drawing and starts prediction. User's feedback on prediction result is used to adjust current network parameters.
 
 
 
